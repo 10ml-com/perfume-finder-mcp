@@ -3,6 +3,8 @@
 
 # 10ML Perfume Finder (perfume MCP server)
 
+[![10ml-com/perfume-finder-mcp MCP server](https://glama.ai/mcp/servers/10ml-com/perfume-finder-mcp/badges/score.svg)](https://glama.ai/mcp/servers/10ml-com/perfume-finder-mcp)
+
 10ML Perfume Finder is the free perfume MCP server and fragrance API from 10ML, an online perfume shop for perfume samples and decants: a remote Model Context Protocol server at https://mcp.10ml.com/mcp that needs no API key and no sign-in. Add the endpoint as a custom connector in Claude, ChatGPT, Cursor, VS Code, Gemini CLI or any MCP client, and your assistant can answer perfume questions from curated data instead of guessing. It covers perfume search, note pyramids, accords, scent families, similar scents and alternatives, layering ideas, gift picks and perfume houses, in ten languages, curated by 10ML's fragrance editors.
 
 Benchmarked in public: in a 40-question test of the free, no-key perfume MCP servers, 10ML answered 39 of 40 correctly and was the fastest; the method and CSV are open at https://10ml.com/perfume-mcp-servers-compared
